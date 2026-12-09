@@ -10,30 +10,30 @@ function Intro() {
                 <div className="intro-grid">
                     <Card
                         img={shieldIcon}
-                        title={"Trusted and Insured"}
-                        text={"Insured healthcare services you can rely on with confidence and peace of mind."}
+                        title={"Friendly and Respectful Service"}
+                        text={"Receive friendly, compassionate, and respectful care from a team that genuinely cares about your well-being and dignity"}
                         altText={"Shield icon"}
                     />
                     <Card
                         img={personIcon}
-                        title={"Personalized Care Plans"}
-                        text={"We work with medical and non-medical professionals to create care solutions tailored to every individual’s needs."}
+                        title={"Reliable and Flexible Support"}
+                        text={"Whether you need ongoing care or one-time help, we adapt to your schedule and changing needs."}
                         altText={"Person Icon"}
                     />
-                    <Card 
+                    <Card
                         img={shieldIcon}
-                        title={"Wide Range of Services"}
-                        text={"From Home care and elderly care to dementia, Live-In, and specialized support, we provide compassionate care for every stage of life."}
+                        title={"Individual Support Arrangements"}
+                        text={"Support tailored to your goals, preferences, and unique needs."}
                         altText={"Shield Icon"}
                     />
-                    <Card 
+                    <Card
                         img={personIcon}
-                        title={"Compassionate Support"}
-                        text={"Our focus is improving quality of life while providing comfort, dignity, and reassurance for both clients and their families"}
+                        title={"Helping People Maintain Independence"}
+                        text={"We empower you to live life on your terms by providing the right support at the right time."}
                         altText={"Person Icon"}
                     />
                     <div className="img-card">
-                        <button className="intro-btn">Get a Call Now</button>
+
                     </div>
                 </div>
             </div>

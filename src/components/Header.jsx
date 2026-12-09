@@ -19,7 +19,7 @@ function Header() {
     }
 
     const handleEscape = (event) => {
-        if(event.key === "Escape") {
+        if (event.key === "Escape") {
             setIsMenuOpen(false);
         }
     }
@@ -56,10 +56,10 @@ function Header() {
 
                     <div className={`nav-links-container ${isMenuOpen ? "active" : ""}`} id="nav-links">
                         <ul className="nav-links">
+                            <li><Link to="/" onClick={handleLinkClick}>Home</Link></li>
                             <li><Link to="/services" onClick={handleLinkClick}>Services</Link></li>
                             <li><Link to="/contact" onClick={handleLinkClick}>Contact</Link></li>
                             <li><Link to="/career" onClick={handleLinkClick}>Career</Link></li>
-                            <li><Link to="/faq" onClick={handleLinkClick}>FAQ</Link></li>
                         </ul>
                     </div>
                     <button className="pill-shape"><img src={phoneIcon} alt={"phone icon"} width={20} height={20} /> Call Us 07404663380</button>

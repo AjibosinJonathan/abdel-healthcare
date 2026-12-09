@@ -6,17 +6,15 @@ function Hero() {
         <section className="container">
             <div className="hero-flex">
                 <div className="hero-text">
-                    <h1>Trusted dignified care
-                        for your loved ones</h1>
-                    <p>Compassionate healthcare support tailored to provide comfort, safety,
-                        and peace of mind for every stage of life.</p>
+                    <h1>You deserve comfort, independence and a helping hand.</h1>
+                    <p>Friendly, reliable home-support services for adults and older people in Leicester and surrounding areas.</p>
                     <div className="hero-cta">
-                        <p>I'm looking for <br/> <span className="bold-text">Adult Care</span> 
-                        <br/> <strong>Services</strong></p>
+                        <p>I'm looking for <br /> <span className="bold-text">Adult Care</span>
+                            <br /> <strong>Services</strong></p>
                         <Link to="/services#specialist-care" className="hero-btn">Read more</Link>
                     </div>
                 </div>
-                <img src={heroimg} alt="healthcare professional caring for a patient" className='hero-img' width={500} height={500}/>
+                <img src={heroimg} alt="healthcare professional caring for a patient" className='hero-img' width={500} height={500} />
             </div>
         </section>
     );
